@@ -1,5 +1,5 @@
-Welcome to the ICT2101-2201-Team-Project wiki!
-Roles
+# Welcome to the ICT2101-2201-Team-Project wiki!
+## Roles
 TEAM LEAD - Tennyson
 TECH LEAD - Chun Guan
 FULL-STACK DEVELOPER - Anna
