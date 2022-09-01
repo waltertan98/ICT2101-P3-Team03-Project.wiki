@@ -1,2 +1,2 @@
 Welcome to the ICT2101-2201-Team-Project wiki!
-Tennyson is leader
+Tennyson is Team Lead
